@@ -1,0 +1,12 @@
+ffmpeg = "ffmpeg"
+ffprobe = "ffprobe"
+model = "tiny"
+language = "uk"
+threads = 2
+silence_db = -35.0
+silence_min_seconds = 0.6
+pause_padding_seconds = 0.15
+max_attempts = 2
+command_timeout_seconds = 3600
+# Optional local CTranslate2 Whisper model directory (no network download):
+# model = "models/whisper-tiny"
