@@ -1,0 +1,16 @@
+{
+  "runs_dir": "runs",
+  "cache_dir": "cache",
+  "model": "tiny",
+  "language": null,
+  "cpu_threads": 2,
+  "beam_size": 1,
+  "silence_db": -35.0,
+  "silence_min_seconds": 0.6,
+  "speech_padding_seconds": 0.2,
+  "min_candidate_seconds": 0.25,
+  "command_timeout_seconds": 600,
+  "max_run_seconds": 3600,
+  "max_attempts": 2,
+  "retry_delay_seconds": 0.5
+}
